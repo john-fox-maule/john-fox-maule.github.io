@@ -103,6 +103,8 @@ jobs:
             echo "Installing Node.js dependencies..."
             npm ci
           fi
+      - name: Install Docsy
+        run: npm install --save-dev docsy
 
       - name: Cache restore
         id: cache-restore
