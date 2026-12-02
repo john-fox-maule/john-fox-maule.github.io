@@ -8,11 +8,7 @@ title = 'The Fox Blog'
   # replacements = "github.com/docsy/docsy/theme -> ../../docsy/theme"
   [module.hugoVersion]
     extended = true
-    min = "0.160.1"
+    min = "0.170.1"
   [[module.imports]]
     path = "github.com/docsy/docsy/theme"
     disable = false
-
-[caches]
-  [caches.images]
-    dir = ':cacheDir/images'
