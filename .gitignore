@@ -424,3 +424,11 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# HUGO
+/public
+/tmp
+resources/
+node_modules/
+.hugo_build.lock
+packages/hugoautogen/hugo_packagemeta.json
