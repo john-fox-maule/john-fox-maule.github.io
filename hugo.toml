@@ -12,3 +12,7 @@ title = 'The Fox Blog'
   [[module.imports]]
     path = "github.com/docsy/docsy/theme"
     disable = false
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
