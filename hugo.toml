@@ -1,4 +1,4 @@
-baseURL = 'https://john-fox-maule.github.io'
+baseURL = 'https://john-fox-maule.github.io/'
 locale = 'en-us'
 title = 'The Fox Blog'
 
@@ -10,7 +10,7 @@ offlineSearch = true
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
-    
+
 [languages]
   [languages.en]
     label ="English"
