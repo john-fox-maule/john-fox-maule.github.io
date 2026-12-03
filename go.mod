@@ -1,4 +1,4 @@
-module github.com/john-fox-maule/john-fox-maule.github.io
+module github.com/john-fox.maule/john-fox-maule.github.io
 
 go 1.27.4
 
