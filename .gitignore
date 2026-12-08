@@ -1,0 +1,14 @@
+# Hugo-generated assets
+.hugo_build.lock
+/packages/hugoautogen/hugo_packagemeta.json
+/public
+/resources
+
+# npm assets
+node_modules/
+
+# Apps & services
+/.vscode
+
+# Lychee link-check cache: derived from link-cache.jsonc by lychee-norm-cache
+.lycheecache
