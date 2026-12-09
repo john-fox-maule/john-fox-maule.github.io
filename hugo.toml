@@ -15,6 +15,15 @@ offlineSearch = true
   [languages.en]
     label ="English"
     weight = 1
+    
+[markup.goldmark.parser.attribute]
+  block = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "tango"
 
 [menus]
   [[menus.main]]
