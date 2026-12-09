@@ -40,6 +40,14 @@ offlineSearch = true
     weight = 30
 
 [params]
+  github_repo = "https://github.com/john-fox-maule/john-fox-maule.github.io"
+  
+  [[params.links.developer]]
+    name = "GitHub"
+    url = "https://github.com/john-fox-maule/john-fox-maule.github.io"
+    icon = "fab fa-github"
+    desc = "Development takes place here!"
+
   [params.ui]
     showLightDarkModeMenu = true
 
