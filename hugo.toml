@@ -44,7 +44,7 @@ offlineSearch = true
   
   [[params.links.developer]]
     name = "GitHub"
-    url = "https://github.com/john-fox-maule/john-fox-maule.github.io"
+    url = "https://github.com/john-fox-maule"
     icon = "fab fa-github"
     desc = "Development takes place here!"
 
