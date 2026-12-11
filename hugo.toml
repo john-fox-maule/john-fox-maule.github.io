@@ -5,7 +5,6 @@ title = 'The Fox Blog'
 contentDir = 'content/en'
 defaultContentLanguage =  'en'
 defaultContentLanguageInSubdir = false
-offlineSearch = true
 
 [caches]
   [caches.images]
@@ -41,6 +40,7 @@ offlineSearch = true
 
 [params]
   github_repo = "https://github.com/john-fox-maule/john-fox-maule.github.io"
+  offlineSearch = true
   
   [[params.links.developer]]
     name = "GitHub"
