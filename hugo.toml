@@ -50,6 +50,9 @@ defaultContentLanguageInSubdir = false
 
   [params.ui]
     showLightDarkModeMenu = true
+    sidebar_menu_compact = true
+    sidebar_menu_foldable = true
+    ul_show = 1
 
 [module]
   proxy = "direct"
