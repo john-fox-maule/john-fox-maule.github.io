@@ -22,6 +22,7 @@ defaultContentLanguageInSubdir = false
   unsafe = true
 
 [markup.highlight]
+  noClasses = false
   style = "tango"
 
 [menus]
