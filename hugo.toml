@@ -48,6 +48,11 @@ defaultContentLanguageInSubdir = false
     url = "https://github.com/john-fox-maule"
     icon = "fab fa-github"
     desc = "Development takes place here!"
+  
+  [params.taxonomy]
+    taxonomyCloud = [ "tags", "categories" ]
+    taxonomyCloudTitle = [ "Tag Cloud", "Categories" ]
+    taxonomyPageHeader = [ "tags", "categories" ]
 
   [params.ui]
     showLightDarkModeMenu = true
