@@ -1,0 +1,20 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $img := .Page.Resources.GetMatch $u.Path -}}
+
+{{- if $img -}}
+  {{- if eq $img.MediaType.SubType "svg" -}}
+    <img src="{{ $img.RelPermalink }}" alt="{{ .Text }}" loading="lazy" decoding="async">
+  {{- else -}}
+    {{- $resized := $img.Resize "1024x webp q85" -}}
+    <img
+      src="{{ $resized.RelPermalink }}"
+      alt="{{ .Text }}"
+      width="{{ $resized.Width }}"
+      height="{{ $resized.Height }}"
+      loading="lazy"
+      decoding="async"
+    >
+  {{- end -}}
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy" decoding="async">
+{{- end -}}
