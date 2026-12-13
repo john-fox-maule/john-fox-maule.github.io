@@ -43,10 +43,21 @@ defaultContentLanguageInSubdir = false
   github_repo = "https://github.com/john-fox-maule/john-fox-maule.github.io"
   offlineSearch = true
   
+  [params.copyright]
+    authors = "John Fox Maule"
+    from_year = 2026
+    to_year = "present"
+
   [[params.links.developer]]
     name = "GitHub"
     url = "https://github.com/john-fox-maule"
     icon = "fab fa-github"
+    desc = "Development takes place here!"
+
+  [[params.links.user]]
+    name = "LinkedIn"
+    url = "https://dk.linkedin.com/in/john-fox-maule"
+    icon = "fab fa-linkedin"
     desc = "Development takes place here!"
   
   [params.taxonomy]
