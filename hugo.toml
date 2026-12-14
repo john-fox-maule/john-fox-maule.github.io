@@ -5,10 +5,14 @@ title = 'The Fox Blog'
 contentDir = 'content/en'
 defaultContentLanguage =  'en'
 defaultContentLanguageInSubdir = false
+enableGitInfo = true
 
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[imaging]
+  resampleFilter = "CatmullRom"
 
 [languages]
   [languages.en]
@@ -40,6 +44,7 @@ defaultContentLanguageInSubdir = false
     weight = 30
 
 [params]
+  btn-lg = 'class="btn btn-lg btn-{1}" role="button"'
   github_repo = "https://github.com/john-fox-maule/john-fox-maule.github.io"
   offlineSearch = true
   
