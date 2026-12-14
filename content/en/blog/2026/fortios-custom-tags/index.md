@@ -1,16 +1,19 @@
 +++
-date = '2026-12-13T09:27:10+01:00'
+date = '2026-12-14T06:00:00+01:00'
 draft = false
 title = 'FortiOS Custom Tags'
-author = "[John Fox Maule](https://dk.linkedin.com/in/john-fox-maule)"
+author = "[John Fox Maule](https://github.com/john-fox-maule)"
 categories = ["Networking"]
 tags = ["Fortinet", "FortiOS 8.0"]
+[[resources]]
+  src = "**.{png,jpg}"
 +++
 
 ## Purpose and use of custom tags
 
 FortiOS 8.0 introduced custom tags which is a really cool, usefull and powerfull feature. It allows you to create [dynamic address groups](#create-address-groups) based on the [tags](#creating-tags) and to use them in policies as source and /or destination. You can also add tags to policies this make it easy to [filter](#filter-policies-based-on-tags).
 
+The following objects can have custom tags assigned:
 - Firewall address and address groups (IPv4 and IPv6)
 - Proxy address and address groups
 - Multicast addresses (IPv4 and IPv6)
@@ -27,7 +30,7 @@ FortiOS 8.0 introduced custom tags which is a really cool, usefull and powerfull
 1. Navigate to Policy & Objects > Tags
 2. Create new or edit existing ones
 
-![Tags](tags.png)
+![Tags](featured-tags.png)
 
 ## Create address group(s)
 
@@ -70,7 +73,7 @@ FortiOS 8.0 introduced custom tags which is a really cool, usefull and powerfull
 
 ![Policy Tagging](policy-tagging.png)
  
-3. Create a firewall [policy](#firewall-policy
+3. Create a firewall [policy](#firewall-policy)
 4. Scroll down to Logging Options
 5. Add the [Tags](#creating-tags) that you created earlier.
 
