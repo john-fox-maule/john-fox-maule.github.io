@@ -47,12 +47,13 @@ enableGitInfo = true
   btn-lg = 'class="btn btn-lg btn-{1}" role="button"'
   github_repo = "https://github.com/john-fox-maule/john-fox-maule.github.io"
   offlineSearch = true
-  
+  [params.drawio]
+enable = true
   [params.copyright]
     authors = "John Fox Maule"
     from_year = 2026
     to_year = "present"
-
+    
   [[params.links.developer]]
     name = "GitHub"
     url = "https://github.com/john-fox-maule"
