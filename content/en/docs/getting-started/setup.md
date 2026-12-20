@@ -73,7 +73,7 @@ defaultContentLanguageInSubdir = false
 
 Merges Node.js dependencies from all Hugo modules into a “packages/hugoautogen” npm workspace.
 ```js
-npm install --save-exact --save-dev sass-embedded@2.1.0
+npm install --save-exact --save-dev sass-embedded@1.109.0
 npm pkg set scripts.hugo=hugo
 hugo mod npm pack
 npm install
