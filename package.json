@@ -3,7 +3,7 @@
     "sass-embedded": "1.109.0"
   },
   "scripts": {
-    "hugo": "hugo"
+    "hugo": "hugo\r"
   },
   "workspaces": [
     "packages/hugoautogen"

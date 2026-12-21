@@ -26,5 +26,5 @@
 	],
 
 	"postCreateCommand": "bash ./.devcontainer/scripts/postCreateCommand.sh",
-	"postStartCommand": "hugo server -D"
+	"postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && hugo server -D"
 }
