@@ -9,6 +9,7 @@ node_modules/
 
 # Apps & services
 /.vscode
+devcontainer-lock.json
 
 # Lychee link-check cache: derived from link-cache.jsonc by lychee-norm-cache
 .lycheecache
