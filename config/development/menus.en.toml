@@ -1,0 +1,73 @@
+[[main]]
+  name = "Docs"
+  pageRef = "docs"
+  weight = 30
+
+  [[main]]
+    name = "Automation and DevOps"
+    pageRef = "docs/automation-and-devops"
+    parent = "Docs"
+    weight = 10
+
+  [[main]]
+    name = "Cloud and Platforms"
+    pageRef = "docs/cloud-and-platforms"
+    parent = "Docs"
+    weight = 20
+
+  [[main]]
+    name = "Compute and Virtualization"
+    pageRef = "docs/compute-and-virtualization"
+    parent = "Docs"
+    weight = 30
+
+  [[main]]
+    name = "Governance and Architecture"
+    pageRef = "docs/governance-and-architecture"
+    parent = "Docs"
+    weight = 40
+
+  [[main]]
+    name = "Networking and Connectivity"
+    pageRef = "docs/networking-and-connectivity"
+    parent = "Docs"
+    weight = 50
+
+  [[main]]
+    name = "Operations and Monitoring"
+    pageRef = "docs/operations-and-monitoring"
+    parent = "Docs"
+    weight = 60
+
+  [[main]]
+    name = "Security and Identity"
+    pageRef = "docs/security-and-identity"
+    parent = "Docs"
+    weight = 70
+
+  [[main]]
+    name = "Storage and Data"
+    pageRef = "docs/storage-and-data"
+    parent = "Docs"
+    weight = 80
+
+[[main]]
+  name = "GitHub"
+  pre = "github"
+  url = "https://github.com/john-fox-maule/infravulpes-template"
+  weight = 80
+
+[[footer]]
+  name = "Authors"
+  pageRef = "authors"
+  weight = 10
+
+[[footer]]
+  name = "Categories"
+  pageRef = "categories"
+  weight = 20
+
+[[footer]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 30

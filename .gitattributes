@@ -1,0 +1,17 @@
+# Set default behavior to automatically normalize line endings 
+* text-auto 
+
+# Explicitly declare text files with specific line endings 
+*.txt text eol=lf 
+*.md text eol=lf 
+*.css text eol=lf 
+*.js text eol=lf
+
+# Windows-specific files should use CRLF 
+bat text eol=crlf 
+cmd text eol=crlf 
+
+# Binary files should not be modified 
+*.png binary 
+*.jpg binary
+*.pdf binary

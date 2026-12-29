@@ -1,0 +1,9 @@
+{
+    "name": "John Fox Maule",
+    "image" : "avatars/john-fox-maule.png",
+    "bio": "Dedicated IT professional",
+    "social": [
+        { "github": "https://github.com/john-fox-maule" },
+        { "linkedin": "https://dk.linkedin.com/in/john-fox-maule" }
+    ]
+}

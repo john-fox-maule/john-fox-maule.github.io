@@ -1,0 +1,14 @@
+# Hugo
+packages/hugoautogen/hugo_packagemeta.json
+public/
+resources/
+.hugo_build.lock
+
+# npm assets
+node_modules/
+
+# Dev container
+.devcontainer/devcontainer-lock.json
+
+# Apps & services
+.vscode/

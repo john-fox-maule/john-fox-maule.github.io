@@ -1,0 +1,19 @@
+backgroundCanvas = true
+colorScheme = "burufugu"
+defaultAppearance = "dark"
+defaultBackgroundImage = "images/background.svg"
+
+[article]
+  showDateOnlyInArticle = true
+  showTaxonomies = true
+  
+[header]
+  layout = "floating"
+
+[homepage]
+  layout = "landing"
+
+[list]
+  cardView = true
+  orderByWeight = true
+  showCards = true

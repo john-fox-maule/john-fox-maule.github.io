@@ -1,0 +1,43 @@
+{
+	"name": "infravulpes",
+	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+	"hostRequirements": {
+		"cpus": 2,
+		"memory": "8gb",
+		"storage": "32gb"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"GitHub.vscode-github-actions",
+				"GitHub.codespaces",
+				"GitHub.vscode-pull-request-github",
+				"ms-vscode.remote-explorer"
+			]
+		}
+	},
+	"features": {
+		"ghcr.io/devcontainers/features/common-utils:2": {},
+		"ghcr.io/prplecake/devcontainer-features/dart-sass:1": {},
+		"ghcr.io/devcontainers/features/git:1": {},
+		"ghcr.io/devcontainers/features/github-cli:1": {},
+		"ghcr.io/devcontainers/features/go:1": {},
+		"ghcr.io/devcontainers/features/hugo:1": {},
+		"ghcr.io/devcontainers/features/node:2": {}
+	},
+
+	"forwardPorts": [
+		1313
+	],
+	"portsAttributes": {
+		"1313": {
+			"label": "Hugo Development Server",
+			"onAutoForward": "openBrowserOnce",
+			"protocol": "http",
+			"requireLocalPort": true
+		}
+	},
+	"postAttachCommand": "bash ./infravulpes.sh",
+	"postCreateCommand": "npm i -g blowfish-tools",
+	"postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}"
+}
