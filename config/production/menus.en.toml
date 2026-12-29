@@ -52,6 +52,35 @@
     weight = 80
 
 [[main]]
+  name = "Fortinet"
+  url = "https://www.fortinet.com"
+  weight = 30
+
+  [[main]]
+    name = "Community"
+    parent = "Fortinet"
+    url = "https://community.fortinet.com/"
+    weight = 31
+
+  [[main]]
+    name = "Document Library"
+    parent = "Fortinet"
+    url = "https://docs.fortinet.com/"
+    weight = 32
+
+  [[main]]
+    name = "Outbreak Threat Map"
+    parent = "Fortinet"
+    url = "https://fortiguard.fortinet.com/threat-map"
+    weight = 33
+
+  [[main]]
+    name = "PSIRT Advisories"
+    parent = "Fortinet"
+    url = "https://www.fortiguard.com/psirt"
+    weight = 34
+
+[[main]]
   name = "GitHub"
   pre = "github"
   url = "https://github.com/john-fox-maule/infravulpes-template"
