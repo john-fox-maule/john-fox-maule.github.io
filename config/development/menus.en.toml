@@ -54,31 +54,31 @@
 [[main]]
   name = "Fortinet"
   url = "https://www.fortinet.com"
-  weight = 30
+  weight = 40
 
   [[main]]
     name = "Community"
     parent = "Fortinet"
     url = "https://community.fortinet.com/"
-    weight = 31
+    weight = 41
 
   [[main]]
     name = "Document Library"
     parent = "Fortinet"
     url = "https://docs.fortinet.com/"
-    weight = 32
+    weight = 42
 
   [[main]]
     name = "Outbreak Threat Map"
     parent = "Fortinet"
     url = "https://fortiguard.fortinet.com/threat-map"
-    weight = 33
+    weight = 43
 
   [[main]]
     name = "PSIRT Advisories"
     parent = "Fortinet"
     url = "https://www.fortiguard.com/psirt"
-    weight = 34
+    weight = 44
 
 [[main]]
   name = "GitHub"
