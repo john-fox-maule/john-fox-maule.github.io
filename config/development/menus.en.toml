@@ -81,6 +81,34 @@
     weight = 44
 
 [[main]]
+  name = "Tools"
+  weight = 50
+
+  [[main]]
+    name = "IPinfo.io"
+    parent = "Tools"
+    url = "https://ipinfo.io/"
+    weight = 51
+
+  [[main]]
+    name = "Shodan Search Engine"
+    parent = "Tools"
+    url = "https://www.shodan.io/"
+    weight = 52
+
+  [[main]]
+    name = "SSL Server Test"
+    parent = "Tools"
+    url = "https://www.ssllabs.com/ssltest/"
+    weight = 53
+
+  [[main]]
+    name = "Visual Subnet Calculator"
+    parent = "Tools"
+    url = "https://visualsubnetcalc.com/"
+    weight = 54
+
+[[main]]
   name = "GitHub"
   pre = "github"
   url = "https://github.com/john-fox-maule/infravulpes-template"
