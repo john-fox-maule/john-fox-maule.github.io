@@ -38,6 +38,5 @@
 		}
 	},
 	"postAttachCommand": "bash ./infravulpes.sh",
-	"postCreateCommand": "npm i -g blowfish-tools",
 	"postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}"
 }
