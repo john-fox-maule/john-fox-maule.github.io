@@ -2,3 +2,14 @@ title = "infravulpes"
 
 [params]
   logo = "images/logo.png"
+
+[params.author]
+  name = "John Fox Maule"
+  image = "avatars/john-fox-maule.png"
+  imageQuality = 96
+  bio = "Dedicated IT professional"
+  links = [
+    { link = "https://infravulpes.bugfinder.dk/" },
+    { github = "https://github.com/john-fox-maule" },
+    { linkedin = "https://dk.linkedin.com/in/john-fox-maule" }
+]
