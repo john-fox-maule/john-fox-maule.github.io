@@ -1,4 +1,9 @@
 [[main]]
+  name = "About"
+  pageRef = "about/"
+  weight = 10
+
+[[main]]
   name = "Docs"
   pageRef = "docs"
   weight = 30
