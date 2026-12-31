@@ -6,6 +6,10 @@ heroImage = 'images/infravulpes.jpg'
 heroCaption = 'InfraVulpes'
 title = 'Built for humans.'
 [[heroButtons]]
-label = 'Explore the docs'
-url = '/docs/'
+  label = 'About'
+  url = '/about/'
+[[heroButtons]]
+  label = 'Explore the docs'
+  url = '/docs/'
+  style = "outline"
 +++
