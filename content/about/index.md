@@ -32,22 +32,8 @@ Through mentoring, training, and knowledge-sharing initiatives, i help my collea
 
 {{< timeline >}}
 
-{{< timelineItem icon="github" badge="2023 - present" header="IT Infrastructure Architect - DLF" >}}
-{{< /timelineItem >}}
-
-{{< timelineItem icon="code" badge="2008 - 2023" header="Infrastructure Specialist - SJ Medier" >}}
-{{< /timelineItem >}}
-
-{{< timelineItem icon="star" badge="2005 - 2013" header="CEO - Fox IT" >}}
-{{< /timelineItem >}}
-
-{{< timelineItem icon="code" badge="2004 - 2005" header="System consultant - Act IT" >}}
-{{< /timelineItem >}}
-
-{{< timelineItem icon="code" badge="1994 - 2004" header="System consultant - Caslon IT" >}}
-{{< /timelineItem >}}
-
-{{< timelineItem icon="code" badge="1989 - 1994" header="IT Operator - Danish Red Cross" >}}
+{{< timelineItem icon="github" badge="INFRAVULPES" header="GitHub Repository" >}}
+  {{< github repo="john-fox-maule/infravulpes-template" showThumbnail=true >}}
 {{< /timelineItem >}}
 
 {{< /timeline >}}
