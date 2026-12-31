@@ -38,5 +38,8 @@
 		}
 	},
 	"postAttachCommand": "bash ./infravulpes.sh",
-	"postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}"
+	"postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}",
+	"remoteEnv": {
+		"GH_TOKEN": "${localEnv:GH_TOKEN}"
+	}
 }
