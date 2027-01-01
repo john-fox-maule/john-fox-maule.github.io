@@ -2,6 +2,7 @@ backgroundCanvas = true
 colorScheme = "burufugu"
 defaultAppearance = "dark"
 defaultBackgroundImage = "images/background.svg"
+enableCodeCopy = true
 
 [article]
   showDateOnlyInArticle = true
